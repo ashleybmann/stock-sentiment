@@ -64,8 +64,8 @@ NVDA's gain is exceptional—nearly 10x the baseline S&P 500 performance over th
 **Prerequisites**
 Python 3.8+, Hugging Face API token (free at huggingface.co/settings/access-tokens)
 
-git clone https://github.com/ashleybmann/stock-analyzer.git
-cd stock-analyzer
+git clone https://github.com/ashleybmann/stock-sentiment.git
+cd stock-sentiment
 pip install -r requirements.txt
 
 Add your token to a .env file:
@@ -78,7 +78,7 @@ Output: outputs/stock_dashboard.html — open in a browser to view.
 First run takes 2–3 minutes. Subsequent runs are faster due to SQLite caching. To refresh headlines, delete headline_db.sqlite and re-run.
 
 **Project Structure**
-stock-analyzer/
+stock-sentiment/
 ├── src/
 │   ├── __init__.py
 │   ├── analysis.py       # Main pipeline
