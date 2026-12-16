@@ -64,7 +64,7 @@ NVDA's gain is exceptional—nearly 10x the baseline S&P 500 performance over th
 **Prerequisites**
 Python 3.8+, Hugging Face API token (free at huggingface.co/settings/access-tokens)
 
-git clone https://github.com/awomann/stock-analyzer.git
+git clone https://github.com/ashleybmann/stock-analyzer.git
 cd stock-analyzer
 pip install -r requirements.txt
 
